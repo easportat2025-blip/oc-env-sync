@@ -1,50 +1,50 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-31T21:13:13+07:00",
+  "updated_at": "2026-12-31T21:28:13+07:00",
   "generated_by": "oc-cloudsync (oc-upgrade kit)",
   "host_alias": "main-pc",
   "os": "nt python 3.12.9",
   "disk": {
     "total_gb": 111.7,
-    "free_gb": 13.82
+    "free_gb": 13.83
   },
   "ram": {
     "total_mb": 3969,
-    "free_mb": 655,
-    "load_percent": 83
+    "free_mb": 739,
+    "load_percent": 81
   },
   "top_processes": [
     {
       "name": "opencode-cli",
-      "ram_mb": 494.8
+      "ram_mb": 491.3
     },
     {
       "name": "ProtonVPN.Client",
-      "ram_mb": 263.9
+      "ram_mb": 200.4
     },
     {
       "name": "MsMpEng",
-      "ram_mb": 187.3
-    },
-    {
-      "name": "python",
-      "ram_mb": 135.6
+      "ram_mb": 196.1
     },
     {
       "name": "opencode-desktop",
-      "ram_mb": 92
+      "ram_mb": 167.4
+    },
+    {
+      "name": "Memory Compression",
+      "ram_mb": 94.3
     },
     {
       "name": "chrome",
-      "ram_mb": 84.9
+      "ram_mb": 81.4
     },
     {
       "name": "powershell",
-      "ram_mb": 70.7
+      "ram_mb": 70.8
     },
     {
       "name": "ChatGPT",
-      "ram_mb": 69.8
+      "ram_mb": 62.8
     }
   ],
   "git": {
@@ -74,7 +74,7 @@
     "graphify_watch_running": false
   },
   "heal_latest": {
-    "timestamp": "2026-12-31T21:13:00+07:00",
+    "timestamp": "2026-12-31T21:13:58+07:00",
     "unresolved": [
       "secret-route-degraded"
     ],
@@ -96,5 +96,5 @@
     "qwen"
   ],
   "skills_count": 19,
-  "encrypted_file": "20261231-211316.enc"
+  "encrypted_file": "20261231-212816.enc"
 }
