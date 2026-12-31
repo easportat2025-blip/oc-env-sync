@@ -1,62 +1,66 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-31T12:18:07+07:00",
+  "updated_at": "2026-12-31T17:26:08+07:00",
   "generated_by": "oc-cloudsync (oc-upgrade kit)",
   "host_alias": "main-pc",
   "os": "nt python 3.12.9",
   "disk": {
     "total_gb": 111.7,
-    "free_gb": 13.87
+    "free_gb": 13.83
   },
   "ram": {
     "total_mb": 3969,
-    "free_mb": 551,
-    "load_percent": 86
+    "free_mb": 417,
+    "load_percent": 89
   },
   "top_processes": [
     {
       "name": "opencode-cli",
-      "ram_mb": 473
-    },
-    {
-      "name": "MsMpEng",
-      "ram_mb": 221.6
+      "ram_mb": 484.1
     },
     {
       "name": "ProtonVPN.Client",
-      "ram_mb": 205.5
+      "ram_mb": 251.7
+    },
+    {
+      "name": "MsMpEng",
+      "ram_mb": 245.8
     },
     {
       "name": "python",
-      "ram_mb": 130.8
+      "ram_mb": 135.1
     },
     {
-      "name": "opencode-cli",
-      "ram_mb": 108.3
-    },
-    {
-      "name": "opencode-cli",
-      "ram_mb": 108
+      "name": "chrome",
+      "ram_mb": 116.3
     },
     {
       "name": "opencode-desktop",
-      "ram_mb": 105.2
+      "ram_mb": 105.4
     },
     {
-      "name": "opencode-cli",
-      "ram_mb": 105.1
+      "name": "powershell",
+      "ram_mb": 99
+    },
+    {
+      "name": "ChatGPT",
+      "ram_mb": 98.6
     }
   ],
   "git": {
     "branch": "master",
     "head": "8ab627b",
-    "dirty_count": 51
+    "dirty_count": 54
   },
   "background": {
     "tasks": [
       {
         "name": "OpenCode Cloud Watchdog",
         "state": "Disabled"
+      },
+      {
+        "name": "OpenCode CloudSync",
+        "state": "Running"
       },
       {
         "name": "OpenCode Disk Guard",
@@ -66,14 +70,14 @@
     "graphify_watch_running": false
   },
   "heal_latest": {
-    "timestamp": "2026-12-31T12:13:02+07:00",
+    "timestamp": "2026-12-31T12:27:40+07:00",
     "unresolved": [
       "mystery-failure"
     ],
     "ok": false
   },
   "doctor_latest": {
-    "timestamp": "2026-12-31T11:26:00+0700",
+    "timestamp": "2026-12-31T12:20:32+0700",
     "ok": false,
     "fail_count": 1
   },
@@ -88,5 +92,5 @@
     "qwen"
   ],
   "skills_count": 19,
-  "encrypted_file": "20261231-121812.enc"
+  "encrypted_file": "20261231-172611.enc"
 }
