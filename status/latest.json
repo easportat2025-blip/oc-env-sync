@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-31T17:26:57+07:00",
+  "updated_at": "2026-12-31T17:28:14+07:00",
   "generated_by": "oc-cloudsync (oc-upgrade kit)",
   "host_alias": "main-pc",
   "os": "nt python 3.12.9",
@@ -10,25 +10,25 @@
   },
   "ram": {
     "total_mb": 3969,
-    "free_mb": 444,
-    "load_percent": 88
+    "free_mb": 654,
+    "load_percent": 83
   },
   "top_processes": [
     {
       "name": "opencode-cli",
-      "ram_mb": 481.1
-    },
-    {
-      "name": "ProtonVPN.Client",
-      "ram_mb": 240.1
+      "ram_mb": 468.2
     },
     {
       "name": "MsMpEng",
-      "ram_mb": 222.3
+      "ram_mb": 231.1
+    },
+    {
+      "name": "ProtonVPN.Client",
+      "ram_mb": 224.1
     },
     {
       "name": "python",
-      "ram_mb": 136.2
+      "ram_mb": 134.5
     },
     {
       "name": "chrome",
@@ -36,15 +36,15 @@
     },
     {
       "name": "opencode-desktop",
-      "ram_mb": 105.7
+      "ram_mb": 89
     },
     {
       "name": "ChatGPT",
-      "ram_mb": 98.7
+      "ram_mb": 82.5
     },
     {
       "name": "powershell",
-      "ram_mb": 70.4
+      "ram_mb": 70.3
     }
   ],
   "git": {
@@ -92,5 +92,5 @@
     "qwen"
   ],
   "skills_count": 19,
-  "encrypted_file": "20261231-172703.enc"
+  "encrypted_file": "20261231-172816.enc"
 }
