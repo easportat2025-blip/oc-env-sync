@@ -1,0 +1,52 @@
+name: cloudsync-watch
+
+# Cloud-side watchdog for the machine's public encrypted status repo.
+# It can only see the sanitized snapshot (it has no decryption key), so it
+# validates shape and freshness, and opens/updates an issue when the machine
+# has not synced recently. It never receives or stores any secret.
+
+on:
+  schedule:
+    - cron: "*/30 * * * *"
+  push:
+    paths:
+      - "status/latest.json"
+      - "sync/validate.py"
+      - ".github/workflows/cloudsync-watch.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate public snapshot
+        run: python sync/validate.py status/latest.json
+      - name: Check freshness
+        id: fresh
+        run: |
+          if python sync/validate.py status/latest.json --check-fresh --max-age-min 45; then
+            echo "stale=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "stale=true" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Open or update stale issue
+        if: steps.fresh.outputs.stale == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          EXISTING=$(gh issue list --search "cloud-sync stale" --state open --json number --jq '.[0].number' || true)
+          UPDATED=$(python -c "import json;print(json.load(open('status/latest.json'))['updated_at'])")
+          BODY="Last machine sync: $UPDATED (older than 45 min). The machine-side sync lives in the oc-upgrade kit (oc-cloudsync.py --sync)."
+          if [ -n "$EXISTING" ]; then
+            gh issue comment "$EXISTING" --body "$BODY"
+          else
+            gh issue create --title "cloud-sync stale" --body "$BODY"
+          fi
