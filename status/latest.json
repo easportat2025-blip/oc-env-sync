@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-31T17:28:14+07:00",
+  "updated_at": "2026-12-31T17:43:13+07:00",
   "generated_by": "oc-cloudsync (oc-upgrade kit)",
   "host_alias": "main-pc",
   "os": "nt python 3.12.9",
@@ -10,41 +10,41 @@
   },
   "ram": {
     "total_mb": 3969,
-    "free_mb": 654,
+    "free_mb": 656,
     "load_percent": 83
   },
   "top_processes": [
     {
       "name": "opencode-cli",
-      "ram_mb": 468.2
-    },
-    {
-      "name": "MsMpEng",
-      "ram_mb": 231.1
+      "ram_mb": 525.7
     },
     {
       "name": "ProtonVPN.Client",
-      "ram_mb": 224.1
+      "ram_mb": 243.2
+    },
+    {
+      "name": "MsMpEng",
+      "ram_mb": 226.4
     },
     {
       "name": "python",
-      "ram_mb": 134.5
-    },
-    {
-      "name": "chrome",
-      "ram_mb": 116.3
+      "ram_mb": 135.9
     },
     {
       "name": "opencode-desktop",
-      "ram_mb": 89
+      "ram_mb": 102.3
+    },
+    {
+      "name": "chrome",
+      "ram_mb": 83.5
     },
     {
       "name": "ChatGPT",
-      "ram_mb": 82.5
+      "ram_mb": 72.4
     },
     {
       "name": "powershell",
-      "ram_mb": 70.3
+      "ram_mb": 70.7
     }
   ],
   "git": {
@@ -56,7 +56,7 @@
     "tasks": [
       {
         "name": "OpenCode Cloud Watchdog",
-        "state": "Disabled"
+        "state": "Ready"
       },
       {
         "name": "OpenCode CloudSync",
@@ -64,15 +64,15 @@
       },
       {
         "name": "OpenCode Disk Guard",
-        "state": "Disabled"
+        "state": "Ready"
       }
     ],
     "graphify_watch_running": false
   },
   "heal_latest": {
-    "timestamp": "2026-12-31T12:27:40+07:00",
+    "timestamp": "2026-12-31T17:41:58+07:00",
     "unresolved": [
-      "mystery-failure"
+      "secret-route-degraded"
     ],
     "ok": false
   },
@@ -92,5 +92,5 @@
     "qwen"
   ],
   "skills_count": 19,
-  "encrypted_file": "20261231-172816.enc"
+  "encrypted_file": "20261231-174316.enc"
 }
