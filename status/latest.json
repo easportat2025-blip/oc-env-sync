@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-31T18:58:13+07:00",
+  "updated_at": "2026-12-31T19:13:13+07:00",
   "generated_by": "oc-cloudsync (oc-upgrade kit)",
   "host_alias": "main-pc",
   "os": "nt python 3.12.9",
@@ -10,41 +10,41 @@
   },
   "ram": {
     "total_mb": 3969,
-    "free_mb": 579,
-    "load_percent": 85
+    "free_mb": 786,
+    "load_percent": 80
   },
   "top_processes": [
     {
       "name": "opencode-cli",
-      "ram_mb": 486.2
+      "ram_mb": 496.1
     },
     {
       "name": "ProtonVPN.Client",
-      "ram_mb": 210.7
+      "ram_mb": 221.8
     },
     {
       "name": "MsMpEng",
-      "ram_mb": 157.7
+      "ram_mb": 172.9
     },
     {
       "name": "chrome",
-      "ram_mb": 151.3
-    },
-    {
-      "name": "chrome",
-      "ram_mb": 148.8
-    },
-    {
-      "name": "chrome",
-      "ram_mb": 97
+      "ram_mb": 163.3
     },
     {
       "name": "python",
-      "ram_mb": 92.7
+      "ram_mb": 128.4
     },
     {
-      "name": "chrome",
-      "ram_mb": 91.2
+      "name": "opencode-desktop",
+      "ram_mb": 93.6
+    },
+    {
+      "name": "Memory Compression",
+      "ram_mb": 87.2
+    },
+    {
+      "name": "powershell",
+      "ram_mb": 70.5
     }
   ],
   "git": {
@@ -92,5 +92,5 @@
     "qwen"
   ],
   "skills_count": 19,
-  "encrypted_file": "20261231-185817.enc"
+  "encrypted_file": "20261231-191318.enc"
 }
