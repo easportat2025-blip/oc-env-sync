@@ -1,50 +1,50 @@
 {
   "schema": 1,
-  "updated_at": "2027-01-01T15:58:13+07:00",
+  "updated_at": "2027-01-01T16:13:13+07:00",
   "generated_by": "oc-cloudsync (oc-upgrade kit)",
   "host_alias": "main-pc",
   "os": "nt python 3.12.9",
   "disk": {
     "total_gb": 111.7,
-    "free_gb": 13.64
+    "free_gb": 11.35
   },
   "ram": {
     "total_mb": 3969,
-    "free_mb": 356,
-    "load_percent": 91
+    "free_mb": 660,
+    "load_percent": 83
   },
   "top_processes": [
     {
-      "name": "chrome",
-      "ram_mb": 250.5
-    },
-    {
-      "name": "chrome",
-      "ram_mb": 241.1
-    },
-    {
-      "name": "chrome",
-      "ram_mb": 224
-    },
-    {
-      "name": "ProtonVPN.Client",
-      "ram_mb": 166.6
-    },
-    {
-      "name": "opencode-cli",
-      "ram_mb": 166
-    },
-    {
-      "name": "chrome",
-      "ram_mb": 153.9
-    },
-    {
-      "name": "chrome",
-      "ram_mb": 151.5
+      "name": "kilo",
+      "ram_mb": 301.1
     },
     {
       "name": "MsMpEng",
-      "ram_mb": 141.3
+      "ram_mb": 230.4
+    },
+    {
+      "name": "VSCodium",
+      "ram_mb": 220.6
+    },
+    {
+      "name": "VSCodium",
+      "ram_mb": 214.6
+    },
+    {
+      "name": "VSCodium",
+      "ram_mb": 178.8
+    },
+    {
+      "name": "chrome",
+      "ram_mb": 157.8
+    },
+    {
+      "name": "opencode-cli",
+      "ram_mb": 137.5
+    },
+    {
+      "name": "VSCodium",
+      "ram_mb": 120.9
     }
   ],
   "git": {
@@ -96,5 +96,5 @@
     "qwen"
   ],
   "skills_count": 19,
-  "encrypted_file": "20270101-155831.enc"
+  "encrypted_file": "20270101-161354.enc"
 }
