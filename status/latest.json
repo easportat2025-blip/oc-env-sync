@@ -1,56 +1,56 @@
 {
   "schema": 1,
-  "updated_at": "2027-01-01T06:58:13+07:00",
+  "updated_at": "2027-01-01T07:13:13+07:00",
   "generated_by": "oc-cloudsync (oc-upgrade kit)",
   "host_alias": "main-pc",
   "os": "nt python 3.12.9",
   "disk": {
     "total_gb": 111.7,
-    "free_gb": 13.72
+    "free_gb": 13.71
   },
   "ram": {
     "total_mb": 3969,
-    "free_mb": 603,
-    "load_percent": 84
+    "free_mb": 1012,
+    "load_percent": 74
   },
   "top_processes": [
     {
       "name": "opencode-cli",
-      "ram_mb": 393.4
+      "ram_mb": 445.6
+    },
+    {
+      "name": "Memory Compression",
+      "ram_mb": 185.1
+    },
+    {
+      "name": "opencode-desktop",
+      "ram_mb": 139
     },
     {
       "name": "MsMpEng",
-      "ram_mb": 215.9
-    },
-    {
-      "name": "ProtonVPN.Client",
-      "ram_mb": 148.7
+      "ram_mb": 134.9
     },
     {
       "name": "python",
-      "ram_mb": 129.5
-    },
-    {
-      "name": "chrome",
-      "ram_mb": 122.1
-    },
-    {
-      "name": "ChatGPT",
-      "ram_mb": 117.9
-    },
-    {
-      "name": "ChatGPT",
-      "ram_mb": 95.3
+      "ram_mb": 131.5
     },
     {
       "name": "powershell",
-      "ram_mb": 70.7
+      "ram_mb": 70.8
+    },
+    {
+      "name": "chrome",
+      "ram_mb": 60.3
+    },
+    {
+      "name": "python",
+      "ram_mb": 51.9
     }
   ],
   "git": {
     "branch": "master",
-    "head": "8ab627b",
-    "dirty_count": 63
+    "head": "00ee999",
+    "dirty_count": 10
   },
   "background": {
     "tasks": [
@@ -74,14 +74,14 @@
     "graphify_watch_running": false
   },
   "heal_latest": {
-    "timestamp": "2027-01-01T06:40:27+07:00",
+    "timestamp": "2027-01-01T07:07:09+07:00",
     "unresolved": [
-      "secret-route-degraded"
+      "mystery-failure"
     ],
     "ok": false
   },
   "doctor_latest": {
-    "timestamp": "2026-12-31T21:35:45+0700",
+    "timestamp": "2027-01-01T07:08:47+0700",
     "ok": false,
     "fail_count": 1
   },
@@ -96,5 +96,5 @@
     "qwen"
   ],
   "skills_count": 19,
-  "encrypted_file": "20270101-065819.enc"
+  "encrypted_file": "20270101-071317.enc"
 }
