@@ -1,50 +1,50 @@
 {
   "schema": 1,
-  "updated_at": "2027-01-01T12:13:14+07:00",
+  "updated_at": "2027-01-01T12:28:14+07:00",
   "generated_by": "oc-cloudsync (oc-upgrade kit)",
   "host_alias": "main-pc",
   "os": "nt python 3.12.9",
   "disk": {
     "total_gb": 111.7,
-    "free_gb": 12.75
+    "free_gb": 12.76
   },
   "ram": {
     "total_mb": 3969,
-    "free_mb": 696,
-    "load_percent": 82
+    "free_mb": 603,
+    "load_percent": 84
   },
   "top_processes": [
     {
       "name": "opencode-cli",
-      "ram_mb": 449.3
-    },
-    {
-      "name": "ProtonVPN.Client",
-      "ram_mb": 160.3
+      "ram_mb": 457
     },
     {
       "name": "MsMpEng",
-      "ram_mb": 158.9
+      "ram_mb": 162.2
+    },
+    {
+      "name": "ProtonVPN.Client",
+      "ram_mb": 154.1
     },
     {
       "name": "chrome",
-      "ram_mb": 155.6
+      "ram_mb": 153.2
     },
     {
       "name": "chrome",
-      "ram_mb": 143.3
+      "ram_mb": 152.9
     },
     {
       "name": "chrome",
-      "ram_mb": 124.9
+      "ram_mb": 141
+    },
+    {
+      "name": "python",
+      "ram_mb": 140.8
     },
     {
       "name": "opencode-desktop",
-      "ram_mb": 99.7
-    },
-    {
-      "name": "chrome",
-      "ram_mb": 81.8
+      "ram_mb": 99.9
     }
   ],
   "git": {
@@ -74,7 +74,7 @@
     "graphify_watch_running": false
   },
   "heal_latest": {
-    "timestamp": "2027-01-01T11:13:58+07:00",
+    "timestamp": "2027-01-01T12:13:59+07:00",
     "unresolved": [
       "secret-route-degraded"
     ],
@@ -96,5 +96,5 @@
     "qwen"
   ],
   "skills_count": 19,
-  "encrypted_file": "20270101-121319.enc"
+  "encrypted_file": "20270101-122819.enc"
 }
