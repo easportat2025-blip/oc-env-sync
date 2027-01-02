@@ -1,50 +1,50 @@
 {
   "schema": 1,
-  "updated_at": "2027-01-02T08:13:14+07:00",
+  "updated_at": "2027-01-02T08:28:13+07:00",
   "generated_by": "oc-cloudsync (oc-upgrade kit)",
   "host_alias": "main-pc",
   "os": "nt python 3.12.9",
   "disk": {
     "total_gb": 111.7,
-    "free_gb": 9.98
+    "free_gb": 10.44
   },
   "ram": {
     "total_mb": 3969,
-    "free_mb": 485,
-    "load_percent": 87
+    "free_mb": 530,
+    "load_percent": 86
   },
   "top_processes": [
     {
       "name": "opencode-cli",
-      "ram_mb": 446.1
+      "ram_mb": 442.3
     },
     {
       "name": "MsMpEng",
-      "ram_mb": 251.7
+      "ram_mb": 224.3
     },
     {
       "name": "ProtonVPN.Client",
-      "ram_mb": 174.6
+      "ram_mb": 191.1
     },
     {
       "name": "RobloxPlayerBeta",
-      "ram_mb": 151.5
+      "ram_mb": 151.6
     },
     {
       "name": "opencode-desktop",
-      "ram_mb": 138.3
-    },
-    {
-      "name": "python",
-      "ram_mb": 104.7
+      "ram_mb": 138
     },
     {
       "name": "opencode-cli",
-      "ram_mb": 96.3
+      "ram_mb": 86.4
     },
     {
-      "name": "opencode-cli",
-      "ram_mb": 95.9
+      "name": "chrome",
+      "ram_mb": 79.1
+    },
+    {
+      "name": "ChatGPT",
+      "ram_mb": 73.5
     }
   ],
   "git": {
@@ -74,9 +74,9 @@
     "graphify_watch_running": false
   },
   "heal_latest": {
-    "timestamp": "2027-01-02T08:07:41+07:00",
+    "timestamp": "2027-01-02T08:13:58+07:00",
     "unresolved": [
-      "mystery-failure"
+      "secret-route-degraded"
     ],
     "ok": false
   },
@@ -96,5 +96,5 @@
     "qwen"
   ],
   "skills_count": 19,
-  "encrypted_file": "20270102-081319.enc"
+  "encrypted_file": "20270102-082821.enc"
 }
