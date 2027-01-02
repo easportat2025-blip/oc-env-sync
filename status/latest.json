@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2027-01-02T08:43:13+07:00",
+  "updated_at": "2027-01-02T08:58:14+07:00",
   "generated_by": "oc-cloudsync (oc-upgrade kit)",
   "host_alias": "main-pc",
   "os": "nt python 3.12.9",
@@ -10,47 +10,47 @@
   },
   "ram": {
     "total_mb": 3969,
-    "free_mb": 564,
-    "load_percent": 85
+    "free_mb": 744,
+    "load_percent": 81
   },
   "top_processes": [
     {
       "name": "opencode-cli",
-      "ram_mb": 420.1
+      "ram_mb": 430.7
     },
     {
       "name": "MsMpEng",
-      "ram_mb": 220.5
-    },
-    {
-      "name": "ProtonVPN.Client",
-      "ram_mb": 208.2
-    },
-    {
-      "name": "RobloxPlayerBeta",
-      "ram_mb": 151.9
+      "ram_mb": 222.5
     },
     {
       "name": "python",
-      "ram_mb": 138.5
+      "ram_mb": 142.3
     },
     {
       "name": "opencode-desktop",
-      "ram_mb": 135
+      "ram_mb": 132.8
     },
     {
-      "name": "chrome",
-      "ram_mb": 79.9
+      "name": "RobloxPlayerBeta",
+      "ram_mb": 125.7
     },
     {
-      "name": "ChatGPT",
-      "ram_mb": 74.9
+      "name": "opencode-cli",
+      "ram_mb": 101.2
+    },
+    {
+      "name": "opencode-cli",
+      "ram_mb": 83
+    },
+    {
+      "name": "powershell",
+      "ram_mb": 70.8
     }
   ],
   "git": {
     "branch": "master",
     "head": "00ee999",
-    "dirty_count": 16
+    "dirty_count": 18
   },
   "background": {
     "tasks": [
@@ -74,16 +74,16 @@
     "graphify_watch_running": false
   },
   "heal_latest": {
-    "timestamp": "2027-01-02T08:13:58+07:00",
+    "timestamp": "2027-01-02T08:55:55+07:00",
     "unresolved": [
-      "secret-route-degraded"
+      "mystery-failure"
     ],
     "ok": false
   },
   "doctor_latest": {
-    "timestamp": "2027-01-01T09:46:35+0700",
-    "ok": false,
-    "fail_count": 1
+    "timestamp": "2027-01-02T08:55:24+0700",
+    "ok": true,
+    "fail_count": 0
   },
   "providers_configured": [
     "codebuff",
@@ -96,5 +96,5 @@
     "qwen"
   ],
   "skills_count": 19,
-  "encrypted_file": "20270102-084317.enc"
+  "encrypted_file": "20270102-085819.enc"
 }
