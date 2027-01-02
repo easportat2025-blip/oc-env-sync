@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2027-01-02T10:28:18+07:00",
+  "updated_at": "2027-01-02T10:43:13+07:00",
   "generated_by": "oc-cloudsync (oc-upgrade kit)",
   "host_alias": "main-pc",
   "os": "nt python 3.12.9",
@@ -10,47 +10,47 @@
   },
   "ram": {
     "total_mb": 3969,
-    "free_mb": 885,
-    "load_percent": 77
+    "free_mb": 746,
+    "load_percent": 81
   },
   "top_processes": [
     {
       "name": "opencode-cli",
-      "ram_mb": 391.4
+      "ram_mb": 401.8
     },
     {
       "name": "ProtonVPN.Client",
-      "ram_mb": 194.6
+      "ram_mb": 198.7
     },
     {
       "name": "MsMpEng",
-      "ram_mb": 173
+      "ram_mb": 187.7
     },
     {
       "name": "RobloxPlayerBeta",
-      "ram_mb": 143.9
+      "ram_mb": 140.6
     },
     {
       "name": "python",
-      "ram_mb": 140.1
+      "ram_mb": 139.7
     },
     {
       "name": "opencode-desktop",
-      "ram_mb": 77.3
-    },
-    {
-      "name": "chrome",
-      "ram_mb": 74.5
+      "ram_mb": 83.7
     },
     {
       "name": "powershell",
-      "ram_mb": 74.2
+      "ram_mb": 70.5
+    },
+    {
+      "name": "chrome",
+      "ram_mb": 64.1
     }
   ],
   "git": {
     "branch": "master",
-    "head": "00ee999",
-    "dirty_count": 34
+    "head": "e78de2e",
+    "dirty_count": 12
   },
   "background": {
     "tasks": [
@@ -81,9 +81,9 @@
     "ok": false
   },
   "doctor_latest": {
-    "timestamp": "2027-01-02T10:29:13+0700",
-    "ok": true,
-    "fail_count": 0
+    "timestamp": "2027-01-01T07:08:47+0700",
+    "ok": false,
+    "fail_count": 1
   },
   "providers_configured": [
     "codebuff",
@@ -96,5 +96,5 @@
     "qwen"
   ],
   "skills_count": 19,
-  "encrypted_file": "20270102-102921.enc"
+  "encrypted_file": "20270102-104316.enc"
 }
