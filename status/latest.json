@@ -1,17 +1,17 @@
 {
   "schema": 1,
-  "updated_at": "2027-01-02T17:13:13+07:00",
+  "updated_at": "2027-01-02T17:28:13+07:00",
   "generated_by": "oc-cloudsync (oc-upgrade kit)",
   "host_alias": "main-pc",
   "os": "nt python 3.12.9",
   "disk": {
     "total_gb": 111.7,
-    "free_gb": 9.19
+    "free_gb": 9.17
   },
   "ram": {
     "total_mb": 3969,
-    "free_mb": 761,
-    "load_percent": 80
+    "free_mb": 673,
+    "load_percent": 83
   },
   "top_processes": [
     {
@@ -20,27 +20,27 @@
     },
     {
       "name": "ProtonVPN.Client",
-      "ram_mb": 244
+      "ram_mb": 248.2
     },
     {
       "name": "MsMpEng",
-      "ram_mb": 202.4
+      "ram_mb": 206.2
     },
     {
       "name": "RobloxPlayerBeta",
-      "ram_mb": 159.1
+      "ram_mb": 159.4
     },
     {
       "name": "python",
-      "ram_mb": 145.6
+      "ram_mb": 140.6
     },
     {
       "name": "chrome",
-      "ram_mb": 109.2
+      "ram_mb": 135.9
     },
     {
       "name": "ChatGPT",
-      "ram_mb": 74.6
+      "ram_mb": 96
     },
     {
       "name": "powershell",
@@ -74,7 +74,7 @@
     "graphify_watch_running": false
   },
   "heal_latest": {
-    "timestamp": "2027-01-02T16:13:59+07:00",
+    "timestamp": "2027-01-02T17:13:57+07:00",
     "unresolved": [
       "secret-route-degraded"
     ],
@@ -96,5 +96,5 @@
     "qwen"
   ],
   "skills_count": 19,
-  "encrypted_file": "20270102-171318.enc"
+  "encrypted_file": "20270102-172818.enc"
 }
