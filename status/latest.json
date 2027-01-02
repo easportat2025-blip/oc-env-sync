@@ -1,26 +1,76 @@
 {
   "schema": 1,
-  "updated_at": "2027-01-02T12:43:21+07:00",
+  "updated_at": "2027-01-02T12:58:19+07:00",
   "generated_by": "oc-cloudsync (oc-upgrade kit)",
   "host_alias": "main-pc",
   "os": "nt python 3.12.9",
   "disk": {
     "total_gb": 111.7,
-    "free_gb": 9.38
+    "free_gb": 9.35
   },
   "ram": {
     "total_mb": 3969,
-    "free_mb": 379,
-    "load_percent": 90
+    "free_mb": 594,
+    "load_percent": 85
   },
-  "top_processes": [],
+  "top_processes": [
+    {
+      "name": "RobloxPlayerBeta",
+      "ram_mb": 939.7
+    },
+    {
+      "name": "opencode-cli",
+      "ram_mb": 287.8
+    },
+    {
+      "name": "MsMpEng",
+      "ram_mb": 132.8
+    },
+    {
+      "name": "ProtonVPN.Client",
+      "ram_mb": 126.9
+    },
+    {
+      "name": "powershell",
+      "ram_mb": 70.9
+    },
+    {
+      "name": "chrome",
+      "ram_mb": 53.7
+    },
+    {
+      "name": "Memory Compression",
+      "ram_mb": 51.4
+    },
+    {
+      "name": "python",
+      "ram_mb": 50.6
+    }
+  ],
   "git": {
     "branch": "master",
     "head": "2a88632",
     "dirty_count": 14
   },
   "background": {
-    "tasks": [],
+    "tasks": [
+      {
+        "name": "OpenCode Cloud Watchdog",
+        "state": "Ready"
+      },
+      {
+        "name": "OpenCode CloudSync",
+        "state": "Running"
+      },
+      {
+        "name": "OpenCode Disk Guard",
+        "state": "Ready"
+      },
+      {
+        "name": "OpenCode Heal",
+        "state": "Ready"
+      }
+    ],
     "graphify_watch_running": false
   },
   "heal_latest": {
@@ -46,5 +96,5 @@
     "qwen"
   ],
   "skills_count": 19,
-  "encrypted_file": "20270102-124526.enc"
+  "encrypted_file": "20270102-125835.enc"
 }
